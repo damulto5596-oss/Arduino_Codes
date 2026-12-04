@@ -196,5 +196,6 @@ def write_text(service_key: str, nx: int = 60, ny: int = 127):
 
 # 단독 테스트용
 if __name__ == "__main__":
-    test_key = "38425da5bc3a0f1551dd6789eba56932b5f1570aaa1824d6debb596f77e980ea"
+    test_key = ""
+
     print("생성된 문장:", write_text(test_key))
