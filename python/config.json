@@ -1,5 +1,5 @@
 {
-  "api_key": "api_key",
+  "api_key": LOCAL_KEY,
   "location": {
     "city_name": "서울특별시 동작구",
     "use_lat_lon": true,
